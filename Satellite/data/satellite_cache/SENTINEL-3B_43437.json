@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_43437",
+    "name": "SENTINEL-3B",
+    "full_name": "SENTINEL-3B",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 802.6603934603672,
+    "inclination": 98.6291,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 43437,
+    "tle_data": {
+      "name": "SENTINEL-3B",
+      "line1": "1 43437U 18039A   25192.77921957  .00000076  00000+0  49614-4 0  9998",
+      "line2": "2 43437  98.6291 260.1582 0001250 123.6956 236.4343 14.26736435375586",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:03.366560"
+    },
+    "last_updated": "2025-07-12T13:58:03.366560",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:03.366560"
+}

@@ -1,0 +1,514 @@
+{
+  "satellites": [
+    {
+      "id": "real_39084",
+      "name": "LANDSAT-8",
+      "full_name": "Landsat 8 (LDCM)",
+      "type": "地球观测",
+      "orbit_type": "LEO",
+      "orbit_height": 702.5485444099531,
+      "inclination": 98.2254,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 2,
+      "sensors": [
+        "OLI",
+        "TIRS"
+      ],
+      "coverage_quality": 92,
+      "norad_id": 39084,
+      "tle_data": {
+        "name": "LANDSAT 8",
+        "line1": "1 39084U 13008A   25170.17528344  .00000320  00000+0  81217-4 0  9992",
+        "line2": "2 39084  98.2254 240.6338 0001434  91.8463 268.2900 14.57101484656857",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:10:56.048855"
+      },
+      "last_updated": "2025-06-19T18:10:56.048855",
+      "real_data": true,
+      "agency": "NASA/USGS",
+      "launch_date": "2013-02-11",
+      "applications": [
+        "土地利用",
+        "水质监测",
+        "环境监测"
+      ]
+    },
+    {
+      "id": "real_49260",
+      "name": "LANDSAT-9",
+      "full_name": "LANDSAT-9",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 702.5524222393251,
+      "inclination": 98.2274,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 49260,
+      "tle_data": {
+        "name": "LANDSAT 9",
+        "line1": "1 49260U 21088A   25170.14091119  .00000309  00000+0  78621-4 0  9990",
+        "line2": "2 49260  98.2274 240.5909 0001491  97.9743 262.1625 14.57100287198128",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:10:56.929940"
+      },
+      "last_updated": "2025-06-19T18:10:56.929940",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_25994",
+      "name": "TERRA",
+      "full_name": "TERRA",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 690.8704222684601,
+      "inclination": 97.9977,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 25994,
+      "tle_data": {
+        "name": "TERRA",
+        "line1": "1 25994U 99068A   25170.14486492  .00000357  00000+0  82384-4 0  9997",
+        "line2": "2 25994  97.9977 228.0412 0001072 325.8211  60.1266 14.60713710356724",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:10:58.050211"
+      },
+      "last_updated": "2025-06-19T18:10:58.050211",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_27424",
+      "name": "AQUA",
+      "full_name": "AQUA",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 688.9449017445513,
+      "inclination": 98.378,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 27424,
+      "tle_data": {
+        "name": "AQUA",
+        "line1": "1 27424U 02022A   25170.20484553  .00000798  00000+0  17155-3 0  9996",
+        "line2": "2 27424  98.3780 128.5806 0001940  66.2454  57.7851 14.61310737230288",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:10:58.931744"
+      },
+      "last_updated": "2025-06-19T18:10:58.931744",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_37849",
+      "name": "SUOMI-NPP",
+      "full_name": "SUOMI-NPP",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 826.9059818134101,
+      "inclination": 98.758,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 37849,
+      "tle_data": {
+        "name": "SUOMI NPP",
+        "line1": "1 37849U 11061A   25170.12764808  .00000069  00000+0  53751-4 0  9990",
+        "line2": "2 37849  98.7580 109.2898 0000528 338.7252  21.3902 14.19540861706922",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:10:59.815439"
+      },
+      "last_updated": "2025-06-19T18:10:59.815439",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_43013",
+      "name": "NOAA-20",
+      "full_name": "NOAA-20",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 827.0085279808109,
+      "inclination": 98.7418,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 43013,
+      "tle_data": {
+        "name": "NOAA 20 (JPSS-1)",
+        "line1": "1 43013U 17073A   25170.14315862  .00000016  00000+0  28559-4 0  9993",
+        "line2": "2 43013  98.7418 108.5971 0000255 149.2768 210.8423 14.19510556392966",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:00.698998"
+      },
+      "last_updated": "2025-06-19T18:11:00.698998",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_40697",
+      "name": "SENTINEL-2A",
+      "full_name": "Sentinel-2A",
+      "type": "地球观测",
+      "orbit_type": "LEO",
+      "orbit_height": 789.0231449156827,
+      "inclination": 98.5692,
+      "spatial_resolution": 10,
+      "temporal_resolution": 10,
+      "spectral_resolution": 1,
+      "sensors": [
+        "MSI"
+      ],
+      "coverage_quality": 95,
+      "norad_id": 40697,
+      "tle_data": {
+        "name": "SENTINEL-2A",
+        "line1": "1 40697U 15028A   25170.20766326  .00000100  00000+0  54916-4 0  9998",
+        "line2": "2 40697  98.5692 245.2624 0001263  93.0688 267.0639 14.30810436521829",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:01.580728"
+      },
+      "last_updated": "2025-06-19T18:11:01.580728",
+      "real_data": true,
+      "agency": "ESA",
+      "launch_date": "2015-06-23",
+      "applications": [
+        "农业监测",
+        "森林监测",
+        "水体监测"
+      ]
+    },
+    {
+      "id": "real_42063",
+      "name": "SENTINEL-2B",
+      "full_name": "SENTINEL-2B",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 789.0174611930552,
+      "inclination": 98.5696,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 42063,
+      "tle_data": {
+        "name": "SENTINEL-2B",
+        "line1": "1 42063U 17013A   25170.20052155  .00000102  00000+0  55660-4 0  9990",
+        "line2": "2 42063  98.5696 245.1961 0001131  95.5613 264.5699 14.30812138432745",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:02.705544"
+      },
+      "last_updated": "2025-06-19T18:11:02.705544",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_41335",
+      "name": "SENTINEL-3A",
+      "full_name": "SENTINEL-3A",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 802.665654651968,
+      "inclination": 98.6252,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 41335,
+      "tle_data": {
+        "name": "SENTINEL-3A",
+        "line1": "1 41335U 16011A   25170.15413916  .00000092  00000+0  56040-4 0  9999",
+        "line2": "2 41335  98.6252 237.7162 0001432 102.2815 257.8525 14.26734867486298",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:03.608376"
+      },
+      "last_updated": "2025-06-19T18:11:03.608376",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_43437",
+      "name": "SENTINEL-3B",
+      "full_name": "SENTINEL-3B",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 802.6662049302186,
+      "inclination": 98.6298,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 43437,
+      "tle_data": {
+        "name": "SENTINEL-3B",
+        "line1": "1 43437U 18039A   25169.91684550  .00000092  00000+0  56218-4 0  9999",
+        "line2": "2 43437  98.6298 237.6115 0000758 109.3549 250.7713 14.26734703372320",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:04.488293"
+      },
+      "last_updated": "2025-06-19T18:11:04.488293",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_39634",
+      "name": "SENTINEL-1A",
+      "full_name": "SENTINEL-1A",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 695.7610075448856,
+      "inclination": 98.1787,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 39634,
+      "tle_data": {
+        "name": "SENTINEL-1A",
+        "line1": "1 39634U 14016A   25170.21334461  .00000138  00000+0  39037-4 0  9993",
+        "line2": "2 39634  98.1787 178.0065 0001376  90.0188 270.1169 14.59199161597112",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:05.372093"
+      },
+      "last_updated": "2025-06-19T18:11:05.372093",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_41456",
+      "name": "SENTINEL-1B",
+      "full_name": "SENTINEL-1B",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 577.4007293450613,
+      "inclination": 98.1426,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 41456,
+      "tle_data": {
+        "name": "SENTINEL-1B",
+        "line1": "1 41456U 16025A   25170.22362568  .00002099  00000+0  18956-3 0  9994",
+        "line2": "2 41456  98.1426 211.5488 0015277 256.3360 103.6159 14.96603291489443",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:06.266023"
+      },
+      "last_updated": "2025-06-19T18:11:06.266023",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_39150",
+      "name": "GF-1",
+      "full_name": "GF-1",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 640.2637690255879,
+      "inclination": 97.9497,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 39150,
+      "tle_data": {
+        "name": "GAOFEN-1",
+        "line1": "1 39150U 13018A   25170.16576809  .00000564  00000+0  88075-4 0  9994",
+        "line2": "2 39150  97.9497 243.7368 0017575 359.7521   0.3677 14.76541018654718",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:07.147076"
+      },
+      "last_updated": "2025-06-19T18:11:07.147076",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_40118",
+      "name": "GF-2",
+      "full_name": "GF-2",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 627.6389461966173,
+      "inclination": 98.0592,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 40118,
+      "tle_data": {
+        "name": "GAOFEN-2",
+        "line1": "1 40118U 14049A   25170.19548952  .00000828  00000+0  11513-3 0  9991",
+        "line2": "2 40118  98.0592 228.8352 0003801 334.9641  25.1386 14.80534037585537",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:08.057233"
+      },
+      "last_updated": "2025-06-19T18:11:08.057233",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_43485",
+      "name": "HY-1C",
+      "full_name": "海洋一号C (Haiyang-1C)",
+      "type": "海洋监测",
+      "orbit_type": "LEO",
+      "orbit_height": 612.7973815430914,
+      "inclination": 97.8429,
+      "spatial_resolution": 50,
+      "temporal_resolution": 3,
+      "spectral_resolution": 2,
+      "sensors": [
+        "COCTS",
+        "CZI"
+      ],
+      "coverage_quality": 90,
+      "norad_id": 43485,
+      "tle_data": {
+        "name": "LUOJIA-1 01",
+        "line1": "1 43485U 18048B   25170.17158973  .00001795  00000+0  21534-3 0  9990",
+        "line2": "2 43485  97.8429 249.0330 0008302 226.8777 133.1744 14.85251239380271",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:08.937887"
+      },
+      "last_updated": "2025-06-19T18:11:08.937887",
+      "real_data": true,
+      "agency": "CNSA",
+      "launch_date": "2018-09-07",
+      "applications": [
+        "海洋水色监测",
+        "海洋环境监测",
+        "海洋灾害监测"
+      ]
+    },
+    {
+      "id": "fallback_46026",
+      "name": "HY-1D",
+      "full_name": "HY-1D",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 778.6252701798255,
+      "inclination": 97.71672776382141,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 82,
+      "norad_id": 46026,
+      "last_updated": "2025-06-19T18:11:10.537602",
+      "real_data": false,
+      "data_source": "fallback",
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    },
+    {
+      "id": "real_43518",
+      "name": "HY-2B",
+      "full_name": "HY-2B",
+      "type": "地球观测卫星",
+      "orbit_type": "LEO",
+      "orbit_height": 318.4615600819643,
+      "inclination": 35.0486,
+      "spatial_resolution": 30,
+      "temporal_resolution": 16,
+      "spectral_resolution": 0,
+      "sensors": [
+        "Optical"
+      ],
+      "coverage_quality": 69.0744,
+      "norad_id": 43518,
+      "tle_data": {
+        "name": "XJS A",
+        "line1": "1 43518U 18054A   25170.20871319  .00287937  00000+0  11805-2 0  9997",
+        "line2": "2 43518  35.0486 235.3042 0006253 119.8875 240.2482 15.84241422391393",
+        "source": "celestrak",
+        "fetch_time": "2025-06-19 18:11:10.919425"
+      },
+      "last_updated": "2025-06-19T18:11:10.919425",
+      "real_data": true,
+      "agency": "Unknown",
+      "launch_date": "Unknown",
+      "applications": []
+    }
+  ],
+  "last_updated": "2025-06-19T18:11:12.303663",
+  "total_count": 17,
+  "data_source": "real_official",
+  "sources": [
+    "CelesTrak",
+    "NASA",
+    "ESA",
+    "CNSA"
+  ]
+}

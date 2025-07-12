@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_45721",
+    "name": "ZY-3-03",
+    "full_name": "ZY-3-03",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 778.6713858555786,
+    "inclination": 98.4761,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 45721,
+    "tle_data": {
+      "name": "HAIYANG-1D",
+      "line1": "1 45721U 20036A   25192.79697471  .00000073  00000+0  41772-4 0  9993",
+      "line2": "2 45721  98.4761 137.6296 0002365  69.2142 290.9296 14.33915890266183",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:19.098635"
+    },
+    "last_updated": "2025-07-12T13:58:19.098635",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:19.098635"
+}

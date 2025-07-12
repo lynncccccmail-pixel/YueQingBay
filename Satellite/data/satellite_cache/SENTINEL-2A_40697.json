@@ -1,0 +1,37 @@
+{
+  "data": {
+    "id": "real_40697",
+    "name": "SENTINEL-2A",
+    "full_name": "Sentinel-2A",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 789.0040066442734,
+    "inclination": 98.5689,
+    "spatial_resolution": 10,
+    "temporal_resolution": 10,
+    "spectral_resolution": 1,
+    "sensors": [
+      "MSI"
+    ],
+    "coverage_quality": 95,
+    "norad_id": 40697,
+    "tle_data": {
+      "name": "SENTINEL-2A",
+      "line1": "1 40697U 15028A   25192.79514793  .00000084  00000+0  48616-4 0  9996",
+      "line2": "2 40697  98.5689 267.5297 0001198  93.5982 266.5338 14.30816167525053",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:00.789001"
+    },
+    "last_updated": "2025-07-12T13:58:00.789001",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "ESA",
+    "launch_date": "2015-06-23",
+    "applications": [
+      "农业监测",
+      "森林监测",
+      "水体监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:00.789001"
+}

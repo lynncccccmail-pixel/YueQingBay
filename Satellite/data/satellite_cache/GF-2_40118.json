@@ -1,0 +1,37 @@
+{
+  "data": {
+    "id": "real_40118",
+    "name": "GF-2",
+    "full_name": "高分二号",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 627.5361959074453,
+    "inclination": 98.0582,
+    "spatial_resolution": 0.8,
+    "temporal_resolution": 5,
+    "spectral_resolution": 1,
+    "sensors": [
+      "PMS"
+    ],
+    "coverage_quality": 98,
+    "norad_id": 40118,
+    "tle_data": {
+      "name": "GAOFEN-2",
+      "line1": "1 40118U 14049A   25192.76836592  .00000558  00000+0  79823-4 0  9997",
+      "line2": "2 40118  98.0582 251.5071 0003433 235.4288 124.6600 14.80566609588874",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:10.675380"
+    },
+    "last_updated": "2025-07-12T13:58:10.675380",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "CNSA",
+    "launch_date": "2014-08-19",
+    "applications": [
+      "城市规划",
+      "土地监测",
+      "环境监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:10.675380"
+}

@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "real_49260",
+    "name": "LANDSAT-9",
+    "full_name": "Landsat 9",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 702.5565138896063,
+    "inclination": 98.2266,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 2,
+    "sensors": [
+      "OLI-2",
+      "TIRS-2"
+    ],
+    "coverage_quality": 92,
+    "norad_id": 49260,
+    "tle_data": {
+      "name": "LANDSAT 9",
+      "line1": "1 49260U 21088A   25192.66459074  .00000234  00000+0  61939-4 0  9990",
+      "line2": "2 49260  98.2266 262.8397 0001327  81.8452 278.2897 14.57099024201405",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:53.824666"
+    },
+    "last_updated": "2025-07-12T13:57:53.824666",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "NASA/USGS",
+    "launch_date": "2021-09-27",
+    "applications": [
+      "土地利用",
+      "水质监测",
+      "环境监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:57:53.824666"
+}

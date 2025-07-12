@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_48621",
+    "name": "HY-2C",
+    "full_name": "HY-2C",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 951.9382508713097,
+    "inclination": 65.9978,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 48621,
+    "tle_data": {
+      "name": "HAIYANG-2D",
+      "line1": "1 48621U 21043A   25192.85632341 -.00000023  00000+0  52969-4 0  9992",
+      "line2": "2 48621  65.9978  72.0083 0007502 268.8715  91.1494 13.83375603209512",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:15.491850"
+    },
+    "last_updated": "2025-07-12T13:58:15.491850",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:15.491850"
+}

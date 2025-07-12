@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "real_39084",
+    "name": "LANDSAT-8",
+    "full_name": "Landsat 8 (LDCM)",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 702.5551273281208,
+    "inclination": 98.2248,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 2,
+    "sensors": [
+      "OLI",
+      "TIRS"
+    ],
+    "coverage_quality": 92,
+    "norad_id": 39084,
+    "tle_data": {
+      "name": "LANDSAT 8",
+      "line1": "1 39084U 13008A   25192.83630169  .00000091  00000+0  30264-4 0  9999",
+      "line2": "2 39084  98.2248 263.0125 0001367  89.0727 271.0628 14.57099452660158",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:53.036665"
+    },
+    "last_updated": "2025-07-12T13:57:53.036665",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "NASA/USGS",
+    "launch_date": "2013-02-11",
+    "applications": [
+      "土地利用",
+      "水质监测",
+      "环境监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:57:53.036665"
+}

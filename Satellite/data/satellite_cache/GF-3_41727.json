@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_41727",
+    "name": "GF-3",
+    "full_name": "GF-3",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 751.1787711102734,
+    "inclination": 98.403,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 41727,
+    "tle_data": {
+      "name": "GAOFEN-3",
+      "line1": "1 41727U 16049A   25192.85538319 -.00000005  00000+0  11669-4 0  9994",
+      "line2": "2 41727  98.4030 200.7320 0001965  95.9013 264.2400 14.42218246469583",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:11.492963"
+    },
+    "last_updated": "2025-07-12T13:58:11.492963",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:11.492963"
+}

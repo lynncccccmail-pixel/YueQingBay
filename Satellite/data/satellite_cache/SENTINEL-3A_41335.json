@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_41335",
+    "name": "SENTINEL-3A",
+    "full_name": "SENTINEL-3A",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 802.6692952142985,
+    "inclination": 98.6245,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 41335,
+    "tle_data": {
+      "name": "SENTINEL-3A",
+      "line1": "1 41335U 16011A   25192.80608249  .00000089  00000+0  54617-4 0  9994",
+      "line2": "2 41335  98.6245 260.0429 0001432  90.8185 269.3160 14.26733782489524",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:02.366562"
+    },
+    "last_updated": "2025-07-12T13:58:02.366562",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:02.366562"
+}

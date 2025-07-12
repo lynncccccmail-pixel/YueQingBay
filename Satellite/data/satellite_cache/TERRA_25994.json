@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "real_25994",
+    "name": "TERRA",
+    "full_name": "Terra (EOS AM-1)",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 690.8173020651275,
+    "inclination": 97.9968,
+    "spatial_resolution": 250,
+    "temporal_resolution": 1,
+    "spectral_resolution": 5,
+    "sensors": [
+      "MODIS",
+      "ASTER",
+      "CERES",
+      "MISR",
+      "MOPITT"
+    ],
+    "coverage_quality": 85,
+    "norad_id": 25994,
+    "tle_data": {
+      "name": "TERRA",
+      "line1": "1 25994U 99068A   25192.83813755  .00000278  00000+0  66130-4 0  9996",
+      "line2": "2 25994  97.9968 249.9619 0001727 185.3476 304.1825 14.60730175360039",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:54.817926"
+    },
+    "last_updated": "2025-07-12T13:57:54.817926",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "NASA",
+    "launch_date": "1999-12-18",
+    "applications": [
+      "气候监测",
+      "环境监测",
+      "水质监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:57:54.817926"
+}

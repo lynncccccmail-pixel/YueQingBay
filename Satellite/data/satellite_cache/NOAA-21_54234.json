@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_54234",
+    "name": "NOAA-21",
+    "full_name": "NOAA-21",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 826.8972010127209,
+    "inclination": 98.7273,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 54234,
+    "tle_data": {
+      "name": "NOAA 21 (JPSS-2)",
+      "line1": "1 54234U 22150A   25192.80521526  .00000024  00000+0  32262-4 0  9990",
+      "line2": "2 54234  98.7273 131.2137 0002756  82.8173 277.3316 14.19543456138253",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:59.987386"
+    },
+    "last_updated": "2025-07-12T13:57:59.987386",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:57:59.987386"
+}

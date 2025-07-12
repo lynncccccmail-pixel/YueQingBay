@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "real_43485",
+    "name": "HY-1C",
+    "full_name": "海洋一号C (Haiyang-1C)",
+    "type": "海洋监测",
+    "orbit_type": "LEO",
+    "orbit_height": 612.5772169503989,
+    "inclination": 97.8426,
+    "spatial_resolution": 50,
+    "temporal_resolution": 3,
+    "spectral_resolution": 2,
+    "sensors": [
+      "COCTS",
+      "CZI"
+    ],
+    "coverage_quality": 90,
+    "norad_id": 43485,
+    "tle_data": {
+      "name": "LUOJIA-1 01",
+      "line1": "1 43485U 18048B   25192.80739764  .00001299  00000+0  15724-3 0  9990",
+      "line2": "2 43485  97.8426 271.3261 0010087 152.0291 208.1468 14.85321404383634",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:13.888531"
+    },
+    "last_updated": "2025-07-12T13:58:13.888531",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "CNSA",
+    "launch_date": "2018-09-07",
+    "applications": [
+      "海洋水色监测",
+      "海洋环境监测",
+      "海洋灾害监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:13.888531"
+}

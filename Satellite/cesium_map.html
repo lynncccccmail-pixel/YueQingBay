@@ -1,0 +1,348 @@
+
+                <!DOCTYPE html>
+                ... HTML内容 ...
+                </html>
+                <html lang="zh-CN">
+                <head>
+                    <meta charset="UTF-8">
+                    <title>卫星监控系统</title>
+                    <script src="https://cesium.com/downloads/cesiumjs/releases/1.95/Build/Cesium/Cesium.js"></script>
+                    <link href="https://cesium.com/downloads/cesiumjs/releases/1.95/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+                    <script src="https://cdn.jsdelivr.net/npm/qwebchannel@5.15.2/qwebchannel.js"></script>
+                    <style>
+                        html, body, #cesiumContainer { width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; }
+                        .toolbar { position: absolute; top: 10px; left: 10px; z-index: 999; background: rgba(42, 42, 42, 0.8); padding: 5px; border-radius: 5px; color: white; }
+                        .toolbar button { margin: 2px; padding: 5px 8px; background: #4285F4; border: none; color: white; border-radius: 3px; cursor: pointer; }
+                        .toolbar button:hover { background: #3367D6; }
+                        .info-box { position: absolute; bottom: 30px; left: 10px; z-index: 999; background: rgba(42, 42, 42, 0.8); padding: 5px; border-radius: 5px; color: white; max-width: 300px; }
+                    </style>
+                </head>
+                <body>
+                    <div id="cesiumContainer"></div>
+                    <div class="toolbar">
+                        <button id="addSatellite">添加卫星</button>
+                        <button id="toggleTracking">显示/隐藏轨迹</button>
+                        <button id="toggleLabels">显示/隐藏标签</button>
+                    </div>
+                    <div class="info-box" id="infoBox">点击地图查询水质</div>
+
+                    <script>
+                        // 初始化Cesium viewer
+                        Cesium.Ion.defaultAccessToken = 'your_cesium_token'; // 替换为你的Cesium令牌
+
+                        var viewer = new Cesium.Viewer('cesiumContainer', {
+                            terrainProvider: Cesium.createWorldTerrain(),
+                            timeline: false,
+                            animation: false
+                        });
+
+                        // 设置初始视图
+                        viewer.camera.flyTo({
+                            destination: Cesium.Cartesian3.fromDegrees(121.0, 28.0, 2000000),
+                            orientation: {
+                                heading: 0.0,
+                                pitch: -Math.PI/2,
+                                roll: 0.0
+                            }
+                        });
+
+                        // 存储卫星实体
+                        var satellites = {};
+                        var showTracks = true;
+                        var showLabels = true;
+
+                        // 设置QWebChannel连接
+                        new QWebChannel(qt.webChannelTransport, function(channel) {
+                            var bridge = channel.objects.bridge;
+
+                            // 地图点击事件
+                            viewer.screenSpaceEventHandler.setInputAction(function(movement) {
+                                var cartesian = viewer.camera.pickEllipsoid(movement.position, viewer.scene.globe.ellipsoid);
+                                if (cartesian) {
+                                    var cartographic = Cesium.Cartographic.fromCartesian(cartesian);
+                                    var longitudeString = Cesium.Math.toDegrees(cartographic.longitude).toFixed(4);
+                                    var latitudeString = Cesium.Math.toDegrees(cartographic.latitude).toFixed(4);
+                                    var height = cartographic.height;
+
+                                    // 更新坐标显示
+                                    bridge.update_coordinates(latitudeString, longitudeString);
+
+                                    // 发送位置选择信号
+                                    bridge.location_selected(parseFloat(latitudeString), parseFloat(longitudeString), height);
+
+                                    // 更新信息框
+                                    document.getElementById('infoBox').innerText = '经度: ' + longitudeString + '° 纬度: ' + latitudeString + '°';
+                                }
+                            }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+                            // 为工具栏添加事件监听
+                            document.getElementById('addSatellite').addEventListener('click', function() {
+                                bridge.request_add_satellite();
+                            });
+
+                            document.getElementById('toggleTracking').addEventListener('click', function() {
+                                showTracks = !showTracks;
+                                for (var id in satellites) {
+                                    if (satellites[id].path) {
+                                        satellites[id].path.show = showTracks;
+                                    }
+                                }
+                            });
+
+                            document.getElementById('toggleLabels').addEventListener('click', function() {
+    showLabels = !showLabels;
+    for (var id in satellites) {
+        satellites[id].label.show = showLabels;
+    }
+});
+
+// 右键点击查询水质
+viewer.screenSpaceEventHandler.setInputAction(function(movement) {
+    var cartesian = viewer.camera.pickEllipsoid(movement.position, viewer.scene.globe.ellipsoid);
+    if (cartesian) {
+        var cartographic = Cesium.Cartographic.fromCartesian(cartesian);
+        var longitudeString = Cesium.Math.toDegrees(cartographic.longitude).toFixed(4);
+        var latitudeString = Cesium.Math.toDegrees(cartographic.latitude).toFixed(4);
+
+        // 发送水质查询信号
+        bridge.query_water_quality(parseFloat(latitudeString), parseFloat(longitudeString));
+    }
+}, Cesium.ScreenSpaceEventType.RIGHT_CLICK);
+});
+
+// 添加卫星到地图
+function addSatellite(id, name, positions) {
+    // 创建卫星模型
+    var satellite = viewer.entities.add({
+        id: id,
+        name: name,
+        position: positions[0],
+        point: {
+            pixelSize: 10,
+            color: Cesium.Color.RED,
+            outlineColor: Cesium.Color.WHITE,
+            outlineWidth: 2
+        },
+        label: {
+            text: name,
+            font: '14px sans-serif',
+            horizontalOrigin: Cesium.HorizontalOrigin.LEFT,
+            verticalOrigin: Cesium.VerticalOrigin.CENTER,
+            pixelOffset: new Cesium.Cartesian2(15, 0),
+            show: showLabels
+        }
+    });
+
+    // 创建轨道路径
+    var path = viewer.entities.add({
+        name: name + ' 轨道',
+        polyline: {
+            positions: positions,
+            width: 2,
+            material: new Cesium.PolylineGlowMaterialProperty({
+                glowPower: 0.2,
+                color: Cesium.Color.BLUE
+            }),
+            show: showTracks
+        }
+    });
+
+    // 存储实体引用
+    satellites[id] = {
+        entity: satellite,
+        path: path,
+        positions: positions,
+        label: satellite.label
+    };
+
+    return satellite;
+}
+
+// 更新卫星位置
+function updateSatellitePosition(id, positionIndex) {
+    if (satellites[id] && satellites[id].positions[positionIndex]) {
+        satellites[id].entity.position = satellites[id].positions[positionIndex];
+    }
+}
+
+// 移除卫星
+function removeSatellite(id) {
+    if (satellites[id]) {
+        viewer.entities.remove(satellites[id].entity);
+        viewer.entities.remove(satellites[id].path);
+        delete satellites[id];
+    }
+}
+
+// 添加目标点
+// 修改添加目标点的函数，确保它们不会被自动移除
+function addTarget(target) {
+    try {
+        // 检查目标是否已存在，如果存在则先移除
+        if (targets[target.id]) {
+            viewer.entities.removeById(target.id);
+            delete targets[target.id];
+        }
+
+        // 创建新的目标实体
+        const entity = viewer.entities.add({
+            id: target.id,
+            name: target.name,
+            position: Cesium.Cartesian3.fromDegrees(target.lng, target.lat, target.alt || 0),
+            point: {
+                pixelSize: 10,
+                color: Cesium.Color.RED,
+                outlineColor: Cesium.Color.WHITE,
+                outlineWidth: 2,
+                heightReference: Cesium.HeightReference.CLAMP_TO_GROUND,
+                disableDepthTestDistance: Number.POSITIVE_INFINITY  // 使目标点始终可见
+            },
+            label: {
+                text: target.name,
+                font: '14px sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -12),
+                heightReference: Cesium.HeightReference.CLAMP_TO_GROUND,
+                disableDepthTestDistance: Number.POSITIVE_INFINITY  // 使标签始终可见
+            },
+            // 添加持久化标志，防止被自动清理
+            persistent: true
+        });
+
+        // 存储目标引用
+        targets[target.id] = {
+            data: target,
+            entity: entity
+        };
+
+        console.log(`Target ${target.id} added successfully`);
+
+        // 强制刷新视图
+        viewer.scene.requestRender();
+
+        return true;
+    } catch (error) {
+        console.error(`Error adding target: ${error}`);
+        return false;
+    }
+}
+
+// 修改clearTargets函数，只清除非持久化目标
+function clearTargets(includeAll = false) {
+    try {
+        for (const id in targets) {
+            if (includeAll || !targets[id].entity.persistent) {
+                viewer.entities.removeById(id);
+                delete targets[id];
+                console.log(`Target ${id} removed`);
+            }
+        }
+
+        // 如果是完全清除，重置targets对象
+        if (includeAll) {
+            targets = {};
+        }
+
+        // 强制刷新视图
+        viewer.scene.requestRender();
+
+        return true;
+    } catch (error) {
+        console.error(`Error clearing targets: ${error}`);
+        return false;
+    }
+}
+
+// 添加此函数来修复卫星观测期间目标可能消失的问题
+function keepTargetsVisible() {
+    // 每5秒检查一次，确保所有目标都可见
+    setInterval(() => {
+        for (const id in targets) {
+            const target = targets[id];
+            if (target && target.data) {
+                // 检查实体是否存在并可见
+                const entity = viewer.entities.getById(id);
+                if (!entity || !entity.show) {
+                    console.log(`Restoring missing target: ${id}`);
+                    // 重新添加目标
+                    addTarget(target.data);
+                }
+            }
+        }
+    }, 5000);
+}
+
+// 在Cesium初始化后调用此函数
+function initCesium() {
+    // 现有的初始化代码...
+
+    // 在最后添加这行
+    keepTargetsVisible();
+}
+
+// 添加乐清湾边界
+function addYueqingBayBoundary() {
+    // 乐清湾近似边界坐标（可能需要更精确的数据）
+    var positions = Cesium.Cartesian3.fromDegreesArray([
+        120.95, 28.05,
+        121.05, 28.05,
+        121.15, 28.15,
+        121.15, 28.25,
+        121.05, 28.30,
+        120.95, 28.25,
+        120.90, 28.15,
+        120.95, 28.05
+    ]);
+
+    viewer.entities.add({
+        name: '乐清湾',
+        polygon: {
+            hierarchy: new Cesium.PolygonHierarchy(positions),
+            material: Cesium.Color.BLUE.withAlpha(0.3),
+            outline: true,
+            outlineColor: Cesium.Color.WHITE
+        }
+    });
+}
+
+// 添加乐清湾边界
+addYueqingBayBoundary();
+
+// 导出方法供Python调用
+window.satelliteManager = {
+    addSatellite: addSatellite,
+    updateSatellitePosition: updateSatellitePosition,
+    removeSatellite: removeSatellite,
+    addTarget: addTarget,
+    flyToPosition: function(lon, lat, height) {
+        viewer.camera.flyTo({
+            destination: Cesium.Cartesian3.fromDegrees(lon, lat, height || 1000000)
+        });
+    },
+    flyToYueqingBay: function() {
+        viewer.camera.flyTo({
+            destination: Cesium.Cartesian3.fromDegrees(121.05, 28.15, 50000),
+            orientation: {
+                heading: 0.0,
+                pitch: -Math.PI/4,
+                roll: 0.0
+            }
+        });
+    },
+    flyToGlobal: function() {
+        viewer.camera.flyTo({
+            destination: Cesium.Cartesian3.fromDegrees(121.0, 28.0, 2000000),
+            orientation: {
+                heading: 0.0,
+                pitch: -Math.PI/2,
+                roll: 0.0
+            }
+        });
+    }
+};
+</script>
+</body>
+ </html>
+            

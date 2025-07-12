@@ -1,0 +1,37 @@
+{
+  "data": {
+    "id": "real_42063",
+    "name": "SENTINEL-2B",
+    "full_name": "Sentinel-2B",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 788.9977285443329,
+    "inclination": 98.5692,
+    "spatial_resolution": 10,
+    "temporal_resolution": 10,
+    "spectral_resolution": 1,
+    "sensors": [
+      "MSI"
+    ],
+    "coverage_quality": 95,
+    "norad_id": 42063,
+    "tle_data": {
+      "name": "SENTINEL-2B",
+      "line1": "1 42063U 17013A   25192.78797227  .00000080  00000+0  47146-4 0  9998",
+      "line2": "2 42063  98.5692 267.4643 0001196  99.8982 260.2336 14.30818047435976",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:01.579565"
+    },
+    "last_updated": "2025-07-12T13:58:01.579565",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "ESA",
+    "launch_date": "2017-03-07",
+    "applications": [
+      "农业监测",
+      "森林监测",
+      "水体监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:01.579565"
+}

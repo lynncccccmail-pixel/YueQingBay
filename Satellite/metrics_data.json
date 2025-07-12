@@ -1,0 +1,520 @@
+{
+  "data_processing": {
+    "success_count": 18,
+    "error_count": 0,
+    "total_files_processed": 18,
+    "total_processing_time": 7.356539487838745,
+    "last_processing_time": "2025-06-24T15:32:18.382195",
+    "processing_history": [
+      {
+        "timestamp": "2025-06-23T17:46:28.443853",
+        "status": "success",
+        "processing_time": 6.2446441650390625,
+        "details": {
+          "file_path": "C:\\Users\\99587\\Desktop\\云南\\1\\0001_1.tif",
+          "file_size": 2880557,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-23T18:20:19.147689",
+        "status": "success",
+        "processing_time": 0.04388260841369629,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0002_1.tif",
+          "file_size": 2044097,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": true,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                104.47174608707428,
+                0.0,
+                -1.0728836059570312e-05,
+                22.94494092464447,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                104.47174608707428,
+                22.93670117855072,
+                104.48273241519928,
+                22.94494092464447
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-23T18:30:28.304512",
+        "status": "success",
+        "processing_time": 0.052724361419677734,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0003_1.tif",
+          "file_size": 2120588,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": false,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                104.48822557926178,
+                0.0,
+                -1.0728836059570312e-05,
+                22.93670117855072,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                104.48822557926178,
+                22.92571485042572,
+                104.49646532535553,
+                22.93670117855072
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:01:51.521004",
+        "status": "success",
+        "processing_time": 0.22539687156677246,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0002_1.tif",
+          "file_size": 2044097,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": false,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                104.47174608707428,
+                0.0,
+                -1.0728836059570312e-05,
+                22.94494092464447,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                104.47174608707428,
+                22.93670117855072,
+                104.48273241519928,
+                22.94494092464447
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:14:13.469865",
+        "status": "success",
+        "processing_time": 0.05286002159118652,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0018_1.tif",
+          "file_size": 3370906,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": false,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                103.13416063785553,
+                0.0,
+                -1.0728836059570312e-05,
+                23.41460645198822,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                103.13416063785553,
+                23.40636670589447,
+                103.14789354801178,
+                23.41460645198822
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:19:09.576705",
+        "status": "success",
+        "processing_time": 0.5265936851501465,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0017_1.tif",
+          "file_size": 32049418,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 21,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": true,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                103.12317430973053,
+                0.0,
+                -1.0728836059570312e-05,
+                23.35692822933197,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                103.12317430973053,
+                23.31572949886322,
+                103.15338671207428,
+                23.35692822933197
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:49:43.611864",
+        "status": "success",
+        "processing_time": 0.04687905311584473,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0003_1.tif",
+          "file_size": 2120588,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": false,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                104.48822557926178,
+                0.0,
+                -1.0728836059570312e-05,
+                22.93670117855072,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                104.48822557926178,
+                22.92571485042572,
+                104.49646532535553,
+                22.93670117855072
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      },
+      {
+        "timestamp": "2025-06-24T15:32:18.382195",
+        "status": "success",
+        "processing_time": 0.1635587215423584,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0011_1.tif",
+          "file_size": 8707560,
+          "processing_params": {
+            "atmospheric_correction": "Sen2Cor",
+            "cloud_threshold": 20,
+            "extract_water": true,
+            "remove_anomalies": true,
+            "cloud_fill": false,
+            "metadata": {
+              "crs": "EPSG:4326",
+              "transform": [
+                1.0728836059570312e-05,
+                0.0,
+                103.37585985660553,
+                0.0,
+                -1.0728836059570312e-05,
+                22.92571485042572,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bounds": [
+                103.37585985660553,
+                22.90648877620697,
+                103.39233934879303,
+                22.92571485042572
+              ]
+            }
+          },
+          "output_bands": 3
+        }
+      }
+    ],
+    "current_import_start": "2025-06-24T15:32:16.480314",
+    "last_import_time": "2025-06-24T15:32:17.021716",
+    "import_history": [
+      {
+        "timestamp": "2025-06-23T17:46:11.771129",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/0001_1_processed.tif",
+          "file_size": 13097183,
+          "bands": 3,
+          "dimensions": "100x100"
+        }
+      },
+      {
+        "timestamp": "2025-06-23T17:46:18.259393",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0001_1.tif",
+          "file_size": 2880557,
+          "bands": 3,
+          "dimensions": "100x100"
+        }
+      },
+      {
+        "timestamp": "2025-06-23T18:08:45.648950",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0001_1.tif",
+          "file_size": 2880557,
+          "bands": 3,
+          "dimensions": "100x100"
+        }
+      },
+      {
+        "timestamp": "2025-06-23T18:20:14.338935",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0002_1.tif",
+          "file_size": 2044097
+        }
+      },
+      {
+        "timestamp": "2025-06-23T18:30:27.136700",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0003_1.tif",
+          "file_size": 2120588
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:01:41.445234",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0002_1.tif",
+          "file_size": 2044097
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:14:10.913274",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0018_1.tif",
+          "file_size": 3370906
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:19:02.632661",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0017_1.tif",
+          "file_size": 32049418
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:49:41.279082",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0003_1.tif",
+          "file_size": 2120588
+        }
+      },
+      {
+        "timestamp": "2025-06-24T15:32:17.021716",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0011_1.tif",
+          "file_size": 8707560
+        }
+      }
+    ],
+    "current_processing_start": "2025-06-24T15:32:18.217639"
+  },
+  "super_resolution": {
+    "success_count": 9,
+    "error_count": 0,
+    "total_images_enhanced": 9,
+    "total_enhancement_time": 31.284624576568604,
+    "last_enhancement_time": "2025-06-24T15:32:43.373662",
+    "enhancement_history": [
+      {
+        "timestamp": "2025-06-23T19:01:59.923686",
+        "status": "success",
+        "processing_time": 7.341872930526733,
+        "details": {
+          "algorithm": "FLRSR",
+          "scale_factor": 2,
+          "psnr": 16.716324530255978,
+          "ssim": 0.927028415293758
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:24:44.136012",
+        "status": "success",
+        "processing_time": 7.334500551223755,
+        "details": {
+          "algorithm": "FLRSR",
+          "scale_factor": 2,
+          "psnr": 22.869601917399443,
+          "ssim": 0.9640672952886103
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:51:48.771992",
+        "status": "success",
+        "processing_time": 7.584181785583496,
+        "details": {
+          "algorithm": "FLRSR",
+          "scale_factor": 2,
+          "psnr": 17.512934610094703,
+          "ssim": 0.9334231453056451
+        }
+      },
+      {
+        "timestamp": "2025-06-24T15:32:43.373662",
+        "status": "success",
+        "processing_time": 9.02406930923462,
+        "details": {
+          "algorithm": "FLRSR",
+          "scale_factor": 2,
+          "psnr": 19.106625685694617,
+          "ssim": 0.9445835476020449
+        }
+      }
+    ],
+    "current_load_start": "2025-06-24T15:32:30.284549",
+    "last_load_time": "2025-06-24T15:32:32.944185",
+    "load_history": [
+      {
+        "timestamp": "2025-06-23T18:52:15.579927",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0003_1.tif",
+          "file_size": 2120588,
+          "image_shape": "(100, 100, 3)",
+          "data_type": "float64"
+        }
+      },
+      {
+        "timestamp": "2025-06-23T19:01:46.473275",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0002_1.tif",
+          "file_size": 2044097,
+          "image_shape": "(768, 1024, 3)",
+          "data_type": "float64"
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:24:24.088817",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/2/0003_2.tif",
+          "file_size": 2292740,
+          "image_shape": "(1024, 768, 3)",
+          "data_type": "float64"
+        }
+      },
+      {
+        "timestamp": "2025-06-24T09:51:36.746514",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0008_1.tif",
+          "file_size": 2899874,
+          "image_shape": "(768, 1280, 3)",
+          "data_type": "float64"
+        }
+      },
+      {
+        "timestamp": "2025-06-24T15:32:32.944185",
+        "status": "success",
+        "processing_time": null,
+        "details": {
+          "file_path": "C:/Users/99587/Desktop/云南/1/0016_1.tif",
+          "file_size": 7516380,
+          "image_shape": "(1280, 2048, 3)",
+          "data_type": "float64"
+        }
+      }
+    ],
+    "current_enhancement_start": "2025-06-24T15:32:34.349593"
+  },
+  "water_quality": {
+    "success_count": 0,
+    "error_count": 0,
+    "total_inversions": 0,
+    "total_inversion_time": 0.0,
+    "last_inversion_time": null,
+    "inversion_history": []
+  },
+  "satellite": {
+    "successful_passes": 0,
+    "missed_passes": 0,
+    "total_predictions": 0,
+    "last_prediction_time": null,
+    "prediction_history": []
+  },
+  "system": {
+    "startup_time": "2025-06-23T17:45:18.908334",
+    "total_operations": 29,
+    "session_start": "2025-06-23T17:45:18.908334"
+  }
+}

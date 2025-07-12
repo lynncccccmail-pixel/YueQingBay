@@ -1,0 +1,39 @@
+{
+  "data": {
+    "id": "real_43518",
+    "name": "HY-2B",
+    "full_name": "海洋二号B",
+    "type": "海洋动力环境监测",
+    "orbit_type": "LEO",
+    "orbit_height": 268.7187626216355,
+    "inclination": 35.048,
+    "spatial_resolution": 25,
+    "temporal_resolution": 14,
+    "spectral_resolution": 3,
+    "sensors": [
+      "雷达高度计",
+      "微波辐射计",
+      "散射计"
+    ],
+    "coverage_quality": 59.072,
+    "norad_id": 43518,
+    "tle_data": {
+      "name": "XJS A",
+      "line1": "1 43518U 18054A   25192.12220591  .00654956  19479-3  10710-2 0  9999",
+      "line2": "2 43518  35.0480  82.7013 0012475 271.0199 206.9261 16.02058535394885",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:14.693691"
+    },
+    "last_updated": "2025-07-12T13:58:14.693691",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "CNSA",
+    "launch_date": "2018-10-25",
+    "applications": [
+      "海面高度",
+      "海面风场",
+      "海面温度"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:14.693691"
+}

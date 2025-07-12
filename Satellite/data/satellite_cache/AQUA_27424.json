@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "real_27424",
+    "name": "AQUA",
+    "full_name": "Aqua (EOS PM-1)",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 688.8480035736866,
+    "inclination": 98.379,
+    "spatial_resolution": 250,
+    "temporal_resolution": 1,
+    "spectral_resolution": 5,
+    "sensors": [
+      "MODIS",
+      "AIRS",
+      "AMSU-A",
+      "CERES",
+      "AMSR-E"
+    ],
+    "coverage_quality": 85,
+    "norad_id": 27424,
+    "tle_data": {
+      "name": "AQUA",
+      "line1": "1 27424U 02022A   25192.85085200  .00000515  00000+0  11401-3 0  9992",
+      "line2": "2 27424  98.3790 151.5140 0001210  52.8390 336.2562 14.61340792233591",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:55.620928"
+    },
+    "last_updated": "2025-07-12T13:57:55.621929",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "NASA",
+    "launch_date": "2002-05-04",
+    "applications": [
+      "水循环",
+      "海洋监测",
+      "大气监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:57:55.621929"
+}

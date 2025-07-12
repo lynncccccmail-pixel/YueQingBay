@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_37804",
+    "name": "ZY-3",
+    "full_name": "ZY-3",
+    "type": "地球观测卫星",
+    "orbit_type": "GEO",
+    "orbit_height": 35857.54958227211,
+    "inclination": 2.8363,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 0,
+    "norad_id": 37804,
+    "tle_data": {
+      "name": "ZHONGXING-1A",
+      "line1": "1 37804U 11047A   25192.50257103  .00000060  00000+0  00000+0 0  9991",
+      "line2": "2 37804   2.8363  82.7734 0003019 350.5317 102.3024  1.00019211 23927",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:17.081527"
+    },
+    "last_updated": "2025-07-12T13:58:17.081527",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:17.081527"
+}

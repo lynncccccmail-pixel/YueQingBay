@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "real_39150",
+    "name": "GF-1",
+    "full_name": "高分一号",
+    "type": "地球观测",
+    "orbit_type": "LEO",
+    "orbit_height": 640.3959542883185,
+    "inclination": 97.9492,
+    "spatial_resolution": 2,
+    "temporal_resolution": 4,
+    "spectral_resolution": 2,
+    "sensors": [
+      "PMS",
+      "WFV"
+    ],
+    "coverage_quality": 98,
+    "norad_id": 39150,
+    "tle_data": {
+      "name": "GAOFEN-1",
+      "line1": "1 39150U 13018A   25192.86844357  .00000382  00000+0  62066-4 0  9991",
+      "line2": "2 39150  97.9492 266.0874 0016042 283.2033  76.7387 14.76499305658068",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:09.875380"
+    },
+    "last_updated": "2025-07-12T13:58:09.875380",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "CNSA",
+    "launch_date": "2013-04-26",
+    "applications": [
+      "国土资源调查",
+      "环境监测",
+      "农业监测"
+    ]
+  },
+  "cached_time": "2025-07-12T13:58:09.875380"
+}

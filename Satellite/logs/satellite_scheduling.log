@@ -1,0 +1,20 @@
+2025-03-29 18:16:27,251 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 18:16:27,462 - satellite_scheduling - INFO - 初始化强化学习模型完成
+2025-03-29 18:16:27,463 - __main__ - ERROR - Failed to initialize 卫星在线调度 tab: 'SatelliteSchedulingTab' object has no attribute 'initUI'
+2025-03-29 19:28:24,515 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 19:28:24,515 - satellite_scheduling - INFO - Initializing RL scheduler model
+2025-03-29 19:29:19,435 - satellite_scheduling - INFO - 卫星调度模块资源已清理
+2025-03-29 21:04:43,973 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 21:05:03,789 - satellite_scheduling - INFO - 强化学习模型初始化完成
+2025-03-29 21:05:04,080 - __main__ - ERROR - Failed to initialize 卫星在线调度 tab: 'SatelliteSchedulingTab' object has no attribute 'add_task'
+2025-03-29 21:06:05,778 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 21:06:06,483 - satellite_scheduling - INFO - 强化学习模型初始化完成
+2025-03-29 21:06:06,559 - __main__ - ERROR - Failed to initialize 卫星在线调度 tab: 'SatelliteSchedulingTab' object has no attribute 'clear_tasks'
+2025-03-29 21:10:13,255 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 21:10:14,070 - satellite_scheduling - INFO - 强化学习模型初始化完成
+2025-03-29 21:11:51,706 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 21:11:52,607 - satellite_scheduling - INFO - 强化学习模型初始化完成
+2025-03-29 21:18:29,438 - satellite_scheduling - INFO - 已加载模拟水质历史数据
+2025-03-29 21:18:30,143 - satellite_scheduling - INFO - 强化学习模型初始化完成
+2025-03-29 21:24:01,447 - __main__ - ERROR - Failed to initialize 卫星在线调度 tab: 'SatelliteSchedulingTab' object has no attribute 'change_view_mode'
+2025-03-29 21:26:53,803 - __main__ - ERROR - Failed to initialize 卫星在线调度 tab: 'SatelliteSchedulingTab' object has no attribute 'on_satellite_selected'

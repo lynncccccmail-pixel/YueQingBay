@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_41556",
+    "name": "ZY-3-02",
+    "full_name": "ZY-3-02",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 501.8404761504089,
+    "inclination": 97.419,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 41556,
+    "tle_data": {
+      "name": "ZIYUAN 3-2 (ZY 3-2)",
+      "line1": "1 41556U 16033A   25192.80869173  .00004046  00000+0  18353-3 0  9991",
+      "line2": "2 41556  97.4190 269.3833 0011614  64.8338 295.4101 15.21325824506233",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:58:17.896188"
+    },
+    "last_updated": "2025-07-12T13:58:17.896188",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:58:17.896188"
+}

@@ -1,0 +1,33 @@
+{
+  "data": {
+    "id": "real_43013",
+    "name": "NOAA-20",
+    "full_name": "NOAA-20",
+    "type": "地球观测卫星",
+    "orbit_type": "LEO",
+    "orbit_height": 826.8925585346906,
+    "inclination": 98.741,
+    "spatial_resolution": 30,
+    "temporal_resolution": 16,
+    "spectral_resolution": 0,
+    "sensors": [
+      "Optical"
+    ],
+    "coverage_quality": 82,
+    "norad_id": 43013,
+    "tle_data": {
+      "name": "NOAA 20 (JPSS-1)",
+      "line1": "1 43013U 17073A   25192.83973033  .00000012  00000+0  26444-4 0  9990",
+      "line2": "2 43013  98.7410 131.0019 0001315 129.3261 230.8032 14.19544828396182",
+      "source": "celestrak",
+      "fetch_time": "2025-07-12 13:57:57.429935"
+    },
+    "last_updated": "2025-07-12T13:57:57.429935",
+    "real_data": true,
+    "data_source": "celestrak",
+    "agency": "Unknown",
+    "launch_date": "Unknown",
+    "applications": []
+  },
+  "cached_time": "2025-07-12T13:57:57.429935"
+}
